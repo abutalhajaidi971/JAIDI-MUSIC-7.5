@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/jaidi_bg"
+        android:overScrollMode="never"
+        android:scrollbars="none" />
+
+    <!-- Solid 100% Opaque Pitch-Black (#000000) Launch Splash Screen -->
+    <FrameLayout
+        android:id="@+id/splashOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="1.0"
+        android:background="#000000"
+        android:clickable="true"
+        android:elevation="24dp"
+        android:focusable="true">
+
+        <!-- Crisp glowing cyan headphone logo strictly centered in the middle -->
+        <ImageView
+            android:id="@+id/splashLogo"
+            android:layout_width="172dp"
+            android:layout_height="172dp"
+            android:layout_gravity="center"
+            android:alpha="0"
+            android:contentDescription="@string/app_name"
+            android:scaleType="fitCenter"
+            android:src="@drawable/splash_headphone_logo" />
+
+        <!-- Compact crisp white JL / JAIDI LABS logo anchored cleanly at the bottom -->
+        <ImageView
+            android:id="@+id/splashBranding"
+            android:layout_width="54dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="36dp"
+            android:adjustViewBounds="true"
+            android:alpha="0"
+            android:contentDescription="JAIDI LABS"
+            android:scaleType="fitCenter"
+            android:src="@drawable/splash_jaidi_labs_logo" />
+
+    </FrameLayout>
+
+</FrameLayout>
